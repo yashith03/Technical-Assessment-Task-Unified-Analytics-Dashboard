@@ -2,7 +2,7 @@
 
 A sophisticated, full-stack analytics solution built with **Next.js 16** and **NestJS 11**. This project demonstrates the integration of multiple analytics providers (**Google Analytics 4** & **Mixpanel**) into a unified, reusable frontend dashboard with a secure backend proxy layer and high-performance **Redis** caching.
 
-![Dashboard Preview](https://via.placeholder.com/800x400?text=Analytics+Dashboard+Preview)
+
 
 ## 🎯 Task Objective
 
