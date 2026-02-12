@@ -8,6 +8,11 @@ A sophisticated, full-stack analytics solution built with **Next.js 16** and **N
 
 The primary goal of this project is to develop **reusable analytics components** that provide deep insights into user behavior while maintaining a clean separation between the frontend presentation and backend data fetching.
 
+<p align="center">
+    <img src="darkmode.png" alt="Dark mode" width="360" />
+    <img src="lightmode.png" alt="Light mode" width="360" />
+</p>
+
 ### Analytics Platforms Integrated
 
 *   **Google Analytics 4 (GA4)**: Tracks and reports on website traffic, providing insights into acquisition, engagement, and user demographics.
